@@ -86,11 +86,11 @@ footer{max-width:1240px;margin:0 auto;padding:0 32px 32px;color:var(--ink-3);fon
 <h2>Chỉ số chính</h2>
 <div class="grid g6">
   <div class="card kpi"><div class="l">Lượt gửi lời mời</div><div class="v">432</div><div class="s">72% mục tiêu 600 KOC · đã qua 45% tháng</div><div class="meter"><i style="width:72%"></i></div></div>
-  <div class="card kpi"><div class="l">Gửi thành công</div><div class="v">94,9%</div><div class="s">410 thành công · 22 lỗi, toàn bộ ở Zalo</div></div>
-  <div class="card kpi"><div class="l">Tỷ lệ phản hồi</div><div class="v">12,9%</div><div class="s">53 phản hồi / 410 tin đến nơi</div></div>
+  <div class="card kpi"><div class="l">Gửi thành công</div><div class="v">92,8%</div><div class="s">401 thành công · 31 lỗi (Zalo 22 · Email 9)</div></div>
+  <div class="card kpi"><div class="l">Tỷ lệ phản hồi</div><div class="v">13,2%</div><div class="s">53 phản hồi / 401 tin đến nơi</div></div>
   <div class="card kpi"><div class="l">KOC quan tâm</div><div class="v">22</div><div class="s">42% số hội thoại Zalo</div></div>
-  <div class="card kpi"><div class="l">KOC xin mẫu</div><div class="v">7</div><div class="s">10 yêu cầu mẫu · 6 KOC đã được duyệt</div></div>
-  <div class="card kpi"><div class="l">KOC ra video gắn giỏ</div><div class="v">2<span style="font-size:16px;color:var(--ink-3)"> / 12</span></div><div class="s">Mục tiêu 2% × 600 · hiện 0,5% (2/432)</div><div class="meter"><i style="width:16.7%;background:var(--accent)"></i></div></div>
+  <div class="card kpi"><div class="l">KOC xin mẫu</div><div class="v">7</div><div class="s">10 yêu cầu mẫu · 7/7 KOC đã được duyệt</div></div>
+  <div class="card kpi"><div class="l">KOC ra video gắn giỏ</div><div class="v">0<span style="font-size:16px;color:var(--ink-3)"> / 12</span></div><div class="s">Mục tiêu 2% × 600 · 5 mẫu đang chờ lên content</div><div class="meter"><i style="width:0%;background:var(--accent)"></i></div></div>
 </div>
 
 <h2>Bộ tiêu chí lọc KOC · Đợt 1</h2>
@@ -117,10 +117,10 @@ footer{max-width:1240px;margin:0 auto;padding:0 32px 32px;color:var(--ink-3);fon
   <table>
     <tr><th>Kênh</th><th class="r">Lượt gửi</th><th class="r">Thành công</th><th class="r">Lỗi</th><th class="r">Phản hồi</th><th class="r">Tỷ lệ</th></tr>
     <tr><td><b>Zalo</b></td><td class="r">373</td><td class="r">351</td><td class="r">22</td><td class="r"><b>52</b></td><td class="r"><b>14,8%</b></td></tr>
-    <tr><td><b>Email</b></td><td class="r">45</td><td class="r">45*</td><td class="r">0*</td><td class="r"><b>0</b></td><td class="r"><b>0%</b></td></tr>
+    <tr><td><b>Email</b></td><td class="r">45</td><td class="r">36</td><td class="r">9</td><td class="r"><b>0</b></td><td class="r"><b>0%</b></td></tr>
   </table>
-  <p class="muted" style="margin:8px 0 0">* Tiktoday báo 45/45 email “đã gửi hết”, nhưng Gmail nhận ≥ 9 thư trả về (không tìm thấy địa chỉ, hộp thư đầy, sự cố gửi). 3 địa chỉ lỗi bị gửi lặp lại ở 2 đợt khác nhau. Tính trên 8 đợt có tách kênh; đợt 07/12 17:40 (14 lượt, 1 phản hồi) chưa tách kênh.</p>
-  <div class="verdict"><b>Kết luận:</b> Email là kênh không hiệu quả: chỉ chiếm 11% lượt gửi, 0 phản hồi, ≥ 20% thư bị trả về mà Tiktoday vẫn tính là “đã gửi”. 100% phản hồi đến từ Zalo (Shop Shine 46 · Shineshop 6 hội thoại).</div>
+  <p class="muted" style="margin:8px 0 0">Lỗi Email = 9 thư bị trả về trong Gmail (không tìm thấy địa chỉ, hộp thư đầy, sự cố gửi); Tiktoday vẫn hiển thị các thư này là “đã gửi”. 3 địa chỉ lỗi bị gửi lặp lại ở 2 đợt khác nhau. Đợt 07/12 17:40 (14 lượt, 1 phản hồi) chưa tách kênh.</p>
+  <div class="verdict"><b>Kết luận:</b> Email là kênh không hiệu quả: 20% thư bị trả về (9/45), 36 thư đến nơi nhưng 0 phản hồi. 100% phản hồi đến từ Zalo (Shop Shine 46 · Shineshop 6 hội thoại).</div>
 </div>
 </div>
 <div>
@@ -157,7 +157,7 @@ footer{max-width:1240px;margin:0 auto;padding:0 32px 32px;color:var(--ink-3);fon
 <h2>Danh sách KOC xin mẫu</h2>
 <div class="card" style="overflow-x:auto">
   <table id="koc"></table>
-  <p class="muted" style="margin:8px 0 0">“Có nội dung” = số sản phẩm TikTok ghi nhận KOC đã gắn trong nội dung.</p>
+  <p class="muted" style="margin:8px 0 0">Theo “Nhà sáng tạo đã quảng bá” trên Trung tâm liên kết: chưa KOC nào trong danh sách đăng video gắn giỏ.</p>
 </div>
 
 <h2>Chi tiết 9 đợt gửi trên Tiktoday</h2>
@@ -168,10 +168,10 @@ footer{max-width:1240px;margin:0 auto;padding:0 32px 32px;color:var(--ink-3);fon
 <h2>Nhận định marketing</h2>
 <div class="insights">
   <div class="ins"><h3>Zalo là đường dây nóng, Email là kênh chết</h3>
-    <p>Zalo: 373 lượt, 52 phản hồi (14,8%). Email: 45 lượt, 0 phản hồi, ≥ 9 thư bị trả về mà Tiktoday vẫn tính “đã gửi”, có địa chỉ chết bị gửi lặp lại. Data email KOC trên Tiktoday không dùng được.</p>
+    <p>Zalo: 373 lượt, 52 phản hồi (14,8%). Email: 45 lượt, 9 thư bị trả về (20%), 36 thư đến nơi nhưng 0 phản hồi; có địa chỉ chết bị gửi lặp lại. Data email KOC trên Tiktoday không dùng được.</p>
     <p class="act">→ Đợt 2 tắt Email, dồn toàn bộ quota sang Zalo.</p></div>
   <div class="ins"><h3>Gõ cửa khó, vào nhà dễ</h3>
-    <p>Chỉ 12,9% KOC trả lời. Nhưng 42% người trả lời là quan tâm, và 19/22 KOC quan tâm đã được mời ngay trên TikTok. Phễu rơi nhiều nhất ở tin nhắn đầu tiên, không phải ở bước chốt. Tỷ lệ phản hồi giữa các đợt dao động từ 3% đến 23%: cùng một kênh nhưng chênh nhau rất xa.</p>
+    <p>Chỉ 13,2% KOC trả lời. Nhưng 42% người trả lời là quan tâm, và 19/22 KOC quan tâm đã được mời ngay trên TikTok. Phễu rơi nhiều nhất ở tin nhắn đầu tiên, không phải ở bước chốt. Tỷ lệ phản hồi giữa các đợt dao động từ 3% đến 23%: cùng một kênh nhưng chênh nhau rất xa.</p>
     <p class="act">→ Đợt 2 test 2 mẫu tin nhắn mở đầu để tìm cách kéo tỷ lệ phản hồi lên.</p></div>
   <div class="ins"><h3>Tóc nhỉnh hơn, nhưng Da không hề lép vế</h3>
     <p>Tóc chiếm 6/10 yêu cầu mẫu, riêng Booster X2 là 3/10, SKU được xin nhiều nhất. Da có 3/7 KOC chọn, và 1 KOC lấy trọn combo sữa rửa mặt + serum.</p>
@@ -180,7 +180,7 @@ footer{max-width:1240px;margin:0 auto;padding:0 32px 32px;color:var(--ink-3);fon
     <p>10% phản hồi là “có cast” (báo 150K–4 triệu/video) và 27% bị gắn “không hợp”. Gần 4/10 cuộc trò chuyện không đi tiếp được.</p>
     <p class="act">→ Soạn sẵn câu trả lời cho nhóm báo cast (chỉ hợp tác hoa hồng + mẫu). Thử thu hẹp danh mục lọc để xem tỷ lệ “không hợp” có giảm không.</p></div>
   <div class="ins"><h3>Nút thắt tiếp theo: nhận mẫu → lên video</h3>
-    <p>Mới có 2/12 video mục tiêu. Nếu giữ tỷ lệ như hiện tại (6 KOC từ Tiktoday được duyệt mẫu trên 410 tin đến nơi), 600 lời mời chỉ ra khoảng 9 KOC nhận mẫu: kể cả 100% lên video vẫn chưa chạm 12.</p>
+    <p>Chưa có video gắn giỏ nào: 7/7 KOC xin mẫu đã được duyệt, 5 yêu cầu đang “chờ lên content”. Nếu giữ tỷ lệ như hiện tại (7 KOC nhận mẫu trên 401 tin đến nơi), 600 lời mời chỉ ra khoảng 10 KOC nhận mẫu: kể cả 100% lên video vẫn chưa chạm 12.</p>
     <p class="act">→ Nhắc KOC đã nhận mẫu theo mốc 7 ngày, đồng thời tăng tỷ lệ phản hồi hoặc tăng số lời mời. Đây mới là tín hiệu sớm: mẫu vừa giao từ 09–14/12, số video còn sẽ tăng.</p></div>
   <div class="ins"><h3>Chưa có đơn từ nhóm KOC Tiktoday</h3>
     <p>Đến 14/12, TikTok chưa ghi nhận đơn liên kết nào từ 20 KOC này. Còn quá sớm để đánh giá doanh thu: cần chờ các video đầu tiên chạy đủ 7–14 ngày.</p></div>
@@ -206,15 +206,15 @@ function bars(id,rows,max){
 bars('funnel',[
   {sep:'Tiktoday'},
   {n:'Lượt gửi',v:432,t:'9 đợt tiếp cận 07–14/12 · Zalo 373 · Email 45 · 14 chưa tách kênh'},
-  {n:'Gửi thành công',v:410,p:94.9,t:'22 lỗi, toàn bộ ở Zalo'},
-  {n:'Phản hồi',v:53,p:12.9,t:'Zalo 52 · Email 0 · đợt chưa tách kênh 1'},
+  {n:'Gửi thành công',v:401,p:92.8,t:'31 lỗi: Zalo 22 · Email 9 (thư bị trả về)'},
+  {n:'Phản hồi',v:53,p:13.2,t:'Zalo 52 · Email 0 · đợt chưa tách kênh 1'},
   {n:'Quan tâm',v:22,p:41.5,t:'Nhãn “Quan tâm - Đã mời”'},
   {sep:'TikTok Shop · KOC từ hộp thoại Tiktoday'},
   {n:'Được mời trên TikTok',v:20,p:90.9,c:'mute',t:'19 KOC quan tâm + 1 KOC có cast. 3 KOC quan tâm chưa có trong lời mời mục tiêu'},
   {n:'Thêm SP vào trưng bày',v:7,p:35,c:'mute',t:'7/20 KOC đã thêm sản phẩm vào trang trưng bày'},
   {n:'Xin mẫu',v:7,p:35,c:'mute',t:'7 KOC · 10 yêu cầu mẫu (so với 20 KOC được mời)'},
-  {n:'Được duyệt / đã gửi mẫu',v:6,p:85.7,c:'mute',t:'1 KOC chờ duyệt (Silver, tạo 14/12)'},
-  {n:'Có video gắn giỏ',v:2,p:33.3,c:'alt',t:'Phương Hồ Ly (3 SP), Tống Minh Chiến (2 SP)'},
+  {n:'Được duyệt mẫu',v:7,p:100,c:'mute',t:'7/7 KOC · 4 đã gửi hàng, 1 chờ gửi, 5 yêu cầu chờ lên content'},
+  {n:'Có video gắn giỏ',v:0,p:0,c:'alt',t:'Chưa KOC nào đăng video gắn giỏ (Nhà sáng tạo đã quảng bá = 0)'},
   {n:'Ra đơn',v:0,p:0,c:'alt',t:'Chưa có đơn liên kết từ nhóm KOC này'}
 ],432);
 bars('tags',[
@@ -226,22 +226,22 @@ bars('tags',[
   {n:'Chưa gắn nhãn',v:1,p:1.9,c:'mute'}
 ],22);
 const koc=[
- ['Phương Hồ Ly','jenny.phuong6',35628,'Tóc','Booster X2','Chờ lên content',3,true],
- ['Tống Minh Chiến','tongminhchienn',12111,'Da','SRM Tràm Trà + Serum 7in1','Chờ lên content',2,true],
+ ['Phương Hồ Ly','jenny.phuong6',35628,'Tóc','Booster X2','Chờ lên content',0,true],
+ ['Tống Minh Chiến','tongminhchienn',12111,'Da','SRM Tràm Trà + Serum 7in1','Chờ lên content',0,true],
  ['Miu Mũm Mĩm','miumummim09',11431,'Da','SRM Tràm Trà','Chờ lên content',0,true],
- ['Silver','doibac0609',6342,'Da','Serum 7in1','Chờ duyệt (mới tạo 14/12)',0,true],
+ ['Silver','doibac0609',6342,'Da','Serum 7in1','Đã duyệt · chờ gửi hàng',0,true],
  ['Minh Hiếu rì viu','minhhieuriviu22',4823,'Tóc','Booster X2 + Sáp Limited','Đã gửi hàng',0,true],
  ['DucViet Wear','ducviet.wear',4475,'Tóc','Sáp Claywax Limited','Chờ lên content',0,true],
  ['Puni Gift','puni.gift.ne',2194,'Tóc','Sáp Sandar Wood + Booster X2','Đã gửi hàng',0,true]
 ];
 const kt=document.getElementById('koc');
-kt.innerHTML='<tr><th>KOC</th><th class="r">Follower</th><th>Dòng</th><th>Sản phẩm</th><th>Trạng thái mẫu</th><th class="r">Có nội dung</th></tr>'+
- koc.map(k=>`<tr><td><b>${k[0]}</b><br><span class="muted">@${k[1]}</span></td><td class="r">${k[2].toLocaleString('vi-VN')}</td><td>${k[3]}</td><td>${k[4]}</td><td>${k[5].startsWith('Chờ lên')?'<span class="badge b-warn">⏳ '+k[5]+'</span>':k[5].startsWith('Chờ duyệt')?'<span class="badge b-warn">● '+k[5]+'</span>':'<span class="badge b-good">✓ '+k[5]+'</span>'}</td><td class="r">${k[6]?'<b>'+k[6]+' SP</b>':'—'}</td></tr>`).join('');
+kt.innerHTML='<tr><th>KOC</th><th class="r">Follower</th><th>Dòng</th><th>Sản phẩm</th><th>Trạng thái mẫu</th><th class="r">Video gắn giỏ</th></tr>'+
+ koc.map(k=>`<tr><td><b>${k[0]}</b><br><span class="muted">@${k[1]}</span></td><td class="r">${k[2].toLocaleString('vi-VN')}</td><td>${k[3]}</td><td>${k[4]}</td><td>${k[5].startsWith('Chờ lên')?'<span class="badge b-warn">⏳ '+k[5]+'</span>':k[5].startsWith('Chờ duyệt')?'<span class="badge b-warn">● '+k[5]+'</span>':'<span class="badge b-good">✓ '+k[5]+'</span>'}</td><td class="r">${k[6]?'<b>'+k[6]+'</b>':'Chưa có'}</td></tr>`).join('');
 const waves=[['07/12 17:40',14,14,0,null,null,null,null,1,'Xong'],['07/12 17:47',33,31,2,32,30,1,1,1,'Xong'],['08/12 10:17',64,60,4,57,53,7,7,13,'Xong'],['08/12 13:53',37,33,4,34,30,3,3,6,'Xong'],['09/12 10:18',53,52,1,45,44,8,8,12,'Đang gửi'],['10/12 10:07',62,61,1,52,51,10,10,5,'Đang gửi'],['14/12 10:45',56,53,3,51,48,5,5,9,'Thiếu biến thể'],['14/12 13:59',52,48,4,46,42,6,6,3,'Đang gửi'],['14/12 15:38',61,58,3,56,53,5,5,3,'Đang gửi']];
 const z=(a,b)=>a==null?'—':`${b}/${a}`;
-document.getElementById('waves').innerHTML='<tr><th>Đợt (ngày tạo)</th><th class="r">Lượt gửi</th><th class="r">Thành công</th><th class="r">Lỗi</th><th class="r">Zalo</th><th class="r">Email</th><th class="r">Phản hồi</th><th class="r">Tỷ lệ phản hồi</th><th>Trạng thái</th></tr>'+
+document.getElementById('waves').innerHTML='<tr><th>Đợt (ngày tạo)</th><th class="r">Lượt gửi</th><th class="r">Thành công (Tiktoday)</th><th class="r">Lỗi Zalo</th><th class="r">Zalo</th><th class="r">Email</th><th class="r">Phản hồi</th><th class="r">Tỷ lệ phản hồi</th><th>Trạng thái</th></tr>'+
  waves.map(w=>`<tr><td>${w[0]}</td><td class="r">${w[1]}</td><td class="r">${w[2]}</td><td class="r">${w[3]}</td><td class="r">${z(w[4],w[5])}</td><td class="r">${z(w[6],w[7])}</td><td class="r">${w[8]}</td><td class="r">${fmt(w[8]/w[2]*100)}%</td><td>${w[9]}</td></tr>`).join('')+
- '<tr><td><b>Tổng</b></td><td class="r"><b>432</b></td><td class="r"><b>410</b></td><td class="r"><b>22</b></td><td class="r"><b>351/373</b></td><td class="r"><b>45/45</b></td><td class="r"><b>53</b></td><td class="r"><b>12,9%</b></td><td></td></tr>';
+ '<tr><td><b>Tổng</b></td><td class="r"><b>432</b></td><td class="r"><b>401</b><br><span class="muted">sau khi trừ 9 email trả về</span></td><td class="r"><b>22</b></td><td class="r"><b>351/373</b></td><td class="r"><b>36/45</b><br><span class="muted">9 trả về</span></td><td class="r"><b>53</b></td><td class="r"><b>13,2%</b></td><td></td></tr>';
 </script>
 </body>
 </html>
